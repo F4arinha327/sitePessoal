@@ -1,0 +1,78 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+main{
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+h2{
+    color: rgb(195, 211, 175);
+    margin-bottom: 10px;
+}
+.perfil{
+    position: relative;
+    margin-bottom: 40px;
+}
+.perfil p{
+    max-width: 600px;
+}
+section header{
+    all: unset; /*limpa possiveis heranças*/
+    display: inline-block;
+    background: linear-gradient(45deg, #3b362d, rgb(201, 128, 33));
+    padding: 4px 10px;
+    border-radius: 15px;
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+section{
+    float: left;
+    width: 70%;
+    margin-top: 0;
+}
+section ul{
+    margin-top: 10px;
+    padding-left: 0; /*remove recuo padrão da ul*/
+    text-align: center;
+}
+section ul li{
+    list-style: square;
+    list-style-position: inside;/*mantém o marcador junto com o texto!!*/
+}
+/* animação hover */
+section ul li:hover{
+    list-style: disc;
+    text-decoration: dotted;
+    color: saddlebrown;
+    transform: translateX(5px);
+    cursor: pointer;
+}
+aside{
+    float: right;
+    width: 30%;
+    background-color: rgb(73, 71, 71);
+    color: rgb(195, 211, 175);
+    padding: 10px;
+    border-radius: 8px;
+    margin-top: 0;
+}
+footer{
+    clear: both;
+}
+/* adaptando o layout para telas menores como celulares e tablets */
+@media (max-width:768px) {
+    .perfil{
+        flex-direction: column;
+        text-align: center;
+    }
+    section, aside{
+        float: none;
+        width: 100%;
+    }
+    aside{
+        margin-top: 20px;
+    }
+}
